@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Us — Skoopy Scoop</title>
+    <meta name="description"
+        content="Learn about the Skoopy Scoop story, our mission, vision, and what drives us to create the most delicious ice cream.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍨</text></svg>">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader-overlay" id="loader">
+        <div class="loader-cone">
+            <svg viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="20" r="16" fill="#FFB6C1" stroke="#E8899A" stroke-width="2" />
+                <circle cx="22" cy="16" r="10" fill="#87CEEB" stroke="#5BB5D5" stroke-width="2" />
+                <circle cx="42" cy="16" r="10" fill="#98D4BB" stroke="#6BBF9F" stroke-width="2" />
+                <polygon points="20,28 44,28 32,60" fill="#F5E6CA" stroke="#D4943A" stroke-width="2"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+        <span class="loader-text">Skoopy Scoop</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-icon">🍦</div>
+                <span class="nav-logo-text">Skoopy Scoop</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="flavors.html">Flavors</a>
+                <a href="about.html" class="active">About</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="offers.html">Offers</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="cart.html" class="nav-cart">🛒<span class="badge">3</span></a>
+                <a href="login.html" class="btn-nav-login">Sign In</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>🏪 About Skoopy Scoop</h1>
+        <p>Our story, our passion, our scoops</p>
+    </div>
+
+    <!-- Our Story -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-image reveal-left">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=600&h=500&fit=crop"
+                        alt="Ice cream shop interior">
+                </div>
+                <div class="about-content reveal-right">
+                    <span class="section-badge">🍨 Our Story</span>
+                    <h2>A Sweet Dream Come True</h2>
+                    <p>It all started in 2015 with a small cart, a big dream, and a recipe passed down through three
+                        generations. What began as a humble neighborhood stand has blossomed into the most beloved ice
+                        cream parlour in the city.</p>
+                    <p>Our founder, Grandma Rose, believed that ice cream should be more than just a treat — it should
+                        be a moment of pure happiness. That philosophy is baked into every single scoop we serve.</p>
+                    <div class="about-features">
+                        <div class="about-feature">🥛 Farm Fresh Dairy</div>
+                        <div class="about-feature">🌿 Natural Ingredients</div>
+                        <div class="about-feature">❄️ Made Fresh Daily</div>
+                        <div class="about-feature">💚 Eco-Friendly</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Mission & Vision -->
+    <section class="section" style="background: linear-gradient(175deg, var(--cream), var(--mint-light));">
+        <div class="container">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 32px;">
+                <div class="reveal"
+                    style="background: white; border-radius: var(--radius-xl); padding: 40px; box-shadow: var(--shadow-md);">
+                    <div style="font-size: 3rem; margin-bottom: 16px;">🎯</div>
+                    <h3
+                        style="font-family: var(--font-display); font-size: 1.8rem; color: var(--chocolate); margin-bottom: 16px;">
+                        Our Mission</h3>
+                    <p style="color: var(--gray-600); line-height: 1.8;">To spread happiness one scoop at a time by
+                        crafting the world's most delicious, premium ice cream using ethically sourced, all-natural
+                        ingredients. We believe every person deserves a moment of sweet joy in their day.</p>
+                </div>
+                <div class="reveal"
+                    style="background: white; border-radius: var(--radius-xl); padding: 40px; box-shadow: var(--shadow-md); animation-delay: 0.15s;">
+                    <div style="font-size: 3rem; margin-bottom: 16px;">🔭</div>
+                    <h3
+                        style="font-family: var(--font-display); font-size: 1.8rem; color: var(--chocolate); margin-bottom: 16px;">
+                        Our Vision</h3>
+                    <p style="color: var(--gray-600); line-height: 1.8;">To become the world's most loved ice cream
+                        brand — known for extraordinary flavors, sustainable practices, and creating communities of joy.
+                        We envision Skoopy Scoop in every neighborhood around the globe.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-badge">👥 Our Team</span>
+                <h2 class="section-title">The Scoopy Squad</h2>
+                <p class="section-subtitle">The passionate people behind your favorite scoops</p>
+            </div>
+            <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 28px;">
+                <div class="reveal"
+                    style="text-align: center; padding: 32px 20px; background: var(--gray-100); border-radius: var(--radius-xl); transition: var(--transition-spring);">
+                    <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?w=200&h=200&fit=crop&crop=face"
+                        alt="Grandma Rose"
+                        style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 16px; border: 4px solid var(--pink);">
+                    <h4 style="font-weight: 800; color: var(--chocolate); margin-bottom: 4px;">Grandma Rose</h4>
+                    <p style="color: var(--strawberry); font-weight: 700; font-size: 0.85rem; margin-bottom: 8px;">
+                        Founder & Chief Flavor Officer</p>
+                    <p style="color: var(--gray-600); font-size: 0.85rem;">The legend who started it all with her secret
+                        recipe book and a wooden cart.</p>
+                </div>
+                <div class="reveal"
+                    style="text-align: center; padding: 32px 20px; background: var(--gray-100); border-radius: var(--radius-xl); transition: var(--transition-spring); animation-delay: 0.1s;">
+                    <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=200&h=200&fit=crop&crop=face"
+                        alt="Alex"
+                        style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 16px; border: 4px solid var(--sky-blue);">
+                    <h4 style="font-weight: 800; color: var(--chocolate); margin-bottom: 4px;">Alex Thompson</h4>
+                    <p style="color: var(--sky-blue-dark); font-weight: 700; font-size: 0.85rem; margin-bottom: 8px;">
+                        CEO & Head of Operations</p>
+                    <p style="color: var(--gray-600); font-size: 0.85rem;">Rose's grandson who scaled the dream from one
+                        cart to 12 stores nationwide.</p>
+                </div>
+                <div class="reveal"
+                    style="text-align: center; padding: 32px 20px; background: var(--gray-100); border-radius: var(--radius-xl); transition: var(--transition-spring); animation-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=200&h=200&fit=crop&crop=face"
+                        alt="Maria"
+                        style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 16px; border: 4px solid var(--mint);">
+                    <h4 style="font-weight: 800; color: var(--chocolate); margin-bottom: 4px;">Maria Garcia</h4>
+                    <p style="color: var(--mint-dark); font-weight: 700; font-size: 0.85rem; margin-bottom: 8px;">Head
+                        of Flavor Innovation</p>
+                    <p style="color: var(--gray-600); font-size: 0.85rem;">A culinary genius responsible for every
+                        unique and unforgettable flavor we create.</p>
+                </div>
+                <div class="reveal"
+                    style="text-align: center; padding: 32px 20px; background: var(--gray-100); border-radius: var(--radius-xl); transition: var(--transition-spring); animation-delay: 0.3s;">
+                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=200&h=200&fit=crop&crop=face"
+                        alt="Sam"
+                        style="width: 120px; height: 120px; border-radius: 50%; object-fit: cover; margin-bottom: 16px; border: 4px solid var(--vanilla);">
+                    <h4 style="font-weight: 800; color: var(--chocolate); margin-bottom: 4px;">Sam Williams</h4>
+                    <p style="color: var(--caramel); font-weight: 700; font-size: 0.85rem; margin-bottom: 8px;">Customer
+                        Happiness Lead</p>
+                    <p style="color: var(--gray-600); font-size: 0.85rem;">Making sure every visit and every order
+                        brings a smile to your face.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats -->
+    <section
+        style="padding: 80px 2rem; background: linear-gradient(135deg, var(--strawberry), var(--berry), var(--blueberry)); color: white; text-align: center;">
+        <div class="container reveal">
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 32px;">
+                <div>
+                    <div style="font-size: 3rem; font-weight: 900;" class="counter" data-target="12" data-suffix="">0
+                    </div>
+                    <div style="font-size: 0.95rem; opacity: 0.85;">Stores Nationwide</div>
+                </div>
+                <div>
+                    <div style="font-size: 3rem; font-weight: 900;" class="counter" data-target="50" data-suffix="+">0
+                    </div>
+                    <div style="font-size: 0.95rem; opacity: 0.85;">Unique Flavors</div>
+                </div>
+                <div>
+                    <div style="font-size: 3rem; font-weight: 900;" class="counter" data-target="25000" data-suffix="+">
+                        0</div>
+                    <div style="font-size: 0.95rem; opacity: 0.85;">Happy Customers</div>
+                </div>
+                <div>
+                    <div style="font-size: 3rem; font-weight: 900;" class="counter" data-target="10" data-suffix="">0
+                    </div>
+                    <div style="font-size: 0.95rem; opacity: 0.85;">Years of Sweetness</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="nav-logo-text">Skoopy Scoop</span>
+                <p>Bringing happiness in every scoop since 2015.</p>
+                <div class="footer-social"><a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">🎵</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4><a href="index.html">Home</a><a href="flavors.html">Flavors</a><a
+                    href="about.html">About Us</a><a href="gallery.html">Gallery</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4><a href="contact.html">Contact Us</a><a href="faq.html">FAQ</a><a
+                    href="offers.html">Offers</a><a href="login.html">Login</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4><a>📞 (123) 456-7890</a><a>✉️ hello@skoopyscoop.com</a><a>📍 123 Scoop Lane, Sweet
+                    City</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Skoopy Scoop. All rights reserved.</p>
+            <p>Made with 🍦 and ❤️</p>
+        </div>
+    </footer>
+
+    <button class="live-chat-btn" aria-label="Live Chat">💬</button>
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart — Skoopy Scoop</title>
+    <meta name="description" content="Review your Skoopy Scoop cart, update quantities, and proceed to checkout.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍨</text></svg>">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader-overlay" id="loader">
+        <div class="loader-cone">
+            <svg viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="20" r="16" fill="#FFB6C1" stroke="#E8899A" stroke-width="2" />
+                <circle cx="22" cy="16" r="10" fill="#87CEEB" stroke="#5BB5D5" stroke-width="2" />
+                <circle cx="42" cy="16" r="10" fill="#98D4BB" stroke="#6BBF9F" stroke-width="2" />
+                <polygon points="20,28 44,28 32,60" fill="#F5E6CA" stroke="#D4943A" stroke-width="2"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+        <span class="loader-text">Skoopy Scoop</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-icon">🍦</div>
+                <span class="nav-logo-text">Skoopy Scoop</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="flavors.html">Flavors</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="offers.html">Offers</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="cart.html" class="nav-cart active">🛒<span class="badge">3</span></a>
+                <a href="login.html" class="btn-nav-login">Sign In</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>🛒 Your Cart</h1>
+        <p>Review your items and get ready for some sweetness!</p>
+    </div>
+
+    <!-- Cart Section -->
+    <section class="section cart-page" style="padding-top: 40px;">
+        <div class="container">
+            <div class="cart-grid">
+                <!-- Cart Items -->
+                <div class="cart-items">
+                    <div class="cart-item reveal">
+                        <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=150&h=150&fit=crop"
+                            alt="Vanilla" class="cart-item-image">
+                        <div class="cart-item-info">
+                            <h3>Classic Vanilla Dream</h3>
+                            <p>Single Scoop • Waffle Cone</p>
+                            <div class="cart-item-price">$4.99</div>
+                        </div>
+                        <div class="cart-qty">
+                            <button class="qty-minus">−</button>
+                            <span>1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                        <button class="cart-remove" aria-label="Remove">🗑️</button>
+                    </div>
+
+                    <div class="cart-item reveal" style="animation-delay:0.1s">
+                        <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=150&h=150&fit=crop"
+                            alt="Belgian Chocolate" class="cart-item-image">
+                        <div class="cart-item-info">
+                            <h3>Belgian Chocolate Bliss</h3>
+                            <p>Double Scoop • Cup</p>
+                            <div class="cart-item-price">$6.99</div>
+                        </div>
+                        <div class="cart-qty">
+                            <button class="qty-minus">−</button>
+                            <span>2</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                        <button class="cart-remove" aria-label="Remove">🗑️</button>
+                    </div>
+
+                    <div class="cart-item reveal" style="animation-delay:0.2s">
+                        <img src="https://images.unsplash.com/photo-1563589173312-476d8c36b3c9?w=150&h=150&fit=crop"
+                            alt="Sundae" class="cart-item-image">
+                        <div class="cart-item-info">
+                            <h3>Classic Fudge Sundae</h3>
+                            <p>Large • Extra Whipped Cream</p>
+                            <div class="cart-item-price">$8.99</div>
+                        </div>
+                        <div class="cart-qty">
+                            <button class="qty-minus">−</button>
+                            <span>1</span>
+                            <button class="qty-plus">+</button>
+                        </div>
+                        <button class="cart-remove" aria-label="Remove">🗑️</button>
+                    </div>
+
+                    <div style="text-align: center; margin-top: 24px;">
+                        <a href="flavors.html" style="color: var(--strawberry); font-weight: 700; font-size: 0.95rem;">+
+                            Add More Items</a>
+                    </div>
+                </div>
+
+                <!-- Cart Summary -->
+                <div class="cart-summary reveal-right">
+                    <h3>Order Summary</h3>
+                    <div class="cart-summary-row">
+                        <span style="color: var(--gray-600);">Subtotal</span>
+                        <span class="cart-subtotal">$27.96</span>
+                    </div>
+                    <div class="cart-summary-row">
+                        <span style="color: var(--gray-600);">Delivery Fee</span>
+                        <span>$2.99</span>
+                    </div>
+                    <div class="cart-summary-row">
+                        <span style="color: var(--gray-600);">Tax</span>
+                        <span>Calculated at checkout</span>
+                    </div>
+
+                    <!-- Promo Code -->
+                    <div style="display: flex; gap: 8px; margin: 20px 0;">
+                        <input type="text" class="form-control" placeholder="Promo code"
+                            style="flex: 1; padding: 10px 16px;">
+                        <button class="btn-sm btn-secondary" style="white-space: nowrap;">Apply</button>
+                    </div>
+
+                    <div class="cart-summary-row total">
+                        <span>Total</span>
+                        <span class="cart-total-amount">$30.95</span>
+                    </div>
+
+                    <button class="btn-primary" style="width: 100%; text-align: center; margin-top: 20px;"
+                        onclick="this.textContent='✓ Order Placed!'; this.style.background='linear-gradient(135deg, #2ecc71, #27ae60)'; setTimeout(()=>{this.textContent='Proceed to Checkout 🍦'; this.style.background='';}, 2500);">Proceed
+                        to Checkout 🍦</button>
+
+                    <div style="text-align: center; margin-top: 16px;">
+                        <p style="font-size: 0.8rem; color: var(--gray-300);">🔒 Secure checkout • 100% satisfaction
+                            guaranteed</p>
+                    </div>
+
+                    <!-- Payment Methods -->
+                    <div
+                        style="display: flex; justify-content: center; gap: 12px; margin-top: 16px; font-size: 1.2rem;">
+                        <span title="Visa">💳</span>
+                        <span title="Mastercard">💳</span>
+                        <span title="Apple Pay">🍎</span>
+                        <span title="PayPal">🅿️</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="nav-logo-text">Skoopy Scoop</span>
+                <p>Bringing happiness in every scoop since 2015.</p>
+                <div class="footer-social"><a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">🎵</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4><a href="index.html">Home</a><a href="flavors.html">Flavors</a><a
+                    href="about.html">About Us</a><a href="gallery.html">Gallery</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4><a href="contact.html">Contact Us</a><a href="faq.html">FAQ</a><a
+                    href="offers.html">Offers</a><a href="login.html">Login</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4><a>📞 (123) 456-7890</a><a>✉️ hello@skoopyscoop.com</a><a>📍 123 Scoop Lane, Sweet
+                    City</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Skoopy Scoop. All rights reserved.</p>
+            <p>Made with 🍦 and ❤️</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

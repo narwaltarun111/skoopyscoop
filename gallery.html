@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery — Skoopy Scoop</title>
+    <meta name="description"
+        content="Browse our mouth-watering gallery of ice cream creations, sundaes, milkshakes, and more at Skoopy Scoop.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍨</text></svg>">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader-overlay" id="loader">
+        <div class="loader-cone">
+            <svg viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="20" r="16" fill="#FFB6C1" stroke="#E8899A" stroke-width="2" />
+                <circle cx="22" cy="16" r="10" fill="#87CEEB" stroke="#5BB5D5" stroke-width="2" />
+                <circle cx="42" cy="16" r="10" fill="#98D4BB" stroke="#6BBF9F" stroke-width="2" />
+                <polygon points="20,28 44,28 32,60" fill="#F5E6CA" stroke="#D4943A" stroke-width="2"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+        <span class="loader-text">Skoopy Scoop</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-icon">🍦</div>
+                <span class="nav-logo-text">Skoopy Scoop</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="flavors.html">Flavors</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html" class="active">Gallery</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="offers.html">Offers</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="cart.html" class="nav-cart">🛒<span class="badge">3</span></a>
+                <a href="login.html" class="btn-nav-login">Sign In</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>📸 Our Gallery</h1>
+        <p>A feast for your eyes — visual stories of sweetness</p>
+    </div>
+
+    <!-- Gallery Grid -->
+    <section class="section">
+        <div class="container">
+            <div class="gallery-grid">
+                <div class="gallery-item reveal">
+                    <img src="https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?w=500&h=500&fit=crop"
+                        alt="Vanilla cone">
+                    <div class="gallery-item-overlay"><span>Classic Vanilla Cone</span></div>
+                </div>
+                <div class="gallery-item reveal" style="animation-delay:0.05s">
+                    <img src="https://images.unsplash.com/photo-1563805042-7684c019e1cb?w=500&h=500&fit=crop"
+                        alt="Chocolate flavors">
+                    <div class="gallery-item-overlay"><span>Triple Chocolate Heaven</span></div>
+                </div>
+                <div class="gallery-item reveal" style="animation-delay:0.1s">
+                    <img src="https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=500&h=500&fit=crop"
+                        alt="Colorful scoops">
+                    <div class="gallery-item-overlay"><span>Rainbow Scoops</span></div>
+                </div>
+                <div class="gallery-item reveal" style="animation-delay:0.15s">
+                    <img src="https://images.unsplash.com/photo-1488900128323-21503983a07e?w=500&h=500&fit=crop"
+                        alt="Banana Split">
+                    <div class="gallery-item-overlay"><span>Banana Split Royale</span></div>
+                </div>
+                <div class="gallery-item reveal" style="animation-delay:0.2s">
+                    <img src="https://images.unsplash.com/photo-1551024601-bec78aea704b?w=500&h=500&fit=crop"
+                        alt="Ice cream shop">
+                    <div class="gallery-item-overlay"><span>Our Parlour Interior</span></div>
+                </div>
+                <div class="gallery-item reveal" style="animation-delay:0.25s">
+                    <img src="https://images.unsplash.com/photo-1501443762994-82bd5dace89a?w=500&h=500&fit=crop"
+                        alt="Waffle cone">
+                    <div class="gallery-item-overlay"><span>Waffle Cone Perfection</span></div>
+                </div>
+                <div class="gallery-item reveal" style="animation-delay:0.3s">
+                    <img src="https://images.unsplash.com/photo-1579954115545-a95591f28bfc?w=500&h=500&fit=crop"
+                        alt="Belgian chocolate">
+                    <div class="gallery-item-overlay"><span>Belgian Chocolate Bliss</span></div>
+                </div>
+                <div class="gallery-item reveal" style="animation-delay:0.35s">
+                    <img src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?w=500&h=500&fit=crop"
+                        alt="Milkshake">
+                    <div class="gallery-item-overlay"><span>Chocolate Milkshake</span></div>
+                </div>
+                <div class="gallery-item reveal" style="animation-delay:0.4s">
+                    <img src="https://images.unsplash.com/photo-1633933358116-a27b902fad35?w=500&h=500&fit=crop"
+                        alt="Strawberry">
+                    <div class="gallery-item-overlay"><span>Strawberry Dreams</span></div>
+                </div>
+                <div class="gallery-item reveal" style="animation-delay:0.45s">
+                    <img src="https://images.unsplash.com/photo-1560008581-09826d1de69e?w=500&h=500&fit=crop"
+                        alt="Mint">
+                    <div class="gallery-item-overlay"><span>Cool Mint Crunch</span></div>
+                </div>
+                <div class="gallery-item reveal" style="animation-delay:0.5s">
+                    <img src="https://images.unsplash.com/photo-1563589173312-476d8c36b3c9?w=500&h=500&fit=crop"
+                        alt="Sundae">
+                    <div class="gallery-item-overlay"><span>Classic Fudge Sundae</span></div>
+                </div>
+                <div class="gallery-item reveal" style="animation-delay:0.55s">
+                    <img src="https://images.unsplash.com/photo-1505394033641-40c6ad1178d7?w=500&h=500&fit=crop"
+                        alt="Berry">
+                    <div class="gallery-item-overlay"><span>Berry Magic</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox -->
+    <div class="lightbox" id="lightbox">
+        <img src="" alt="Gallery full view">
+        <button class="lightbox-close" aria-label="Close">✕</button>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="nav-logo-text">Skoopy Scoop</span>
+                <p>Bringing happiness in every scoop since 2015.</p>
+                <div class="footer-social"><a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">🎵</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4><a href="index.html">Home</a><a href="flavors.html">Flavors</a><a
+                    href="about.html">About Us</a><a href="gallery.html">Gallery</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4><a href="contact.html">Contact Us</a><a href="faq.html">FAQ</a><a
+                    href="offers.html">Offers</a><a href="login.html">Login</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4><a>📞 (123) 456-7890</a><a>✉️ hello@skoopyscoop.com</a><a>📍 123 Scoop Lane, Sweet
+                    City</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Skoopy Scoop. All rights reserved.</p>
+            <p>Made with 🍦 and ❤️</p>
+        </div>
+    </footer>
+
+    <button class="live-chat-btn" aria-label="Live Chat">💬</button>
+    <script src="script.js"></script>
+</body>
+
+</html>

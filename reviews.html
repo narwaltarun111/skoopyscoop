@@ -1,0 +1,254 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Customer Reviews — Skoopy Scoop</title>
+    <meta name="description"
+        content="Read what our customers say about Skoopy Scoop ice cream. 4.9 star rating from 25,000+ happy ice cream lovers!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍨</text></svg>">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader-overlay" id="loader">
+        <div class="loader-cone">
+            <svg viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="20" r="16" fill="#FFB6C1" stroke="#E8899A" stroke-width="2" />
+                <circle cx="22" cy="16" r="10" fill="#87CEEB" stroke="#5BB5D5" stroke-width="2" />
+                <circle cx="42" cy="16" r="10" fill="#98D4BB" stroke="#6BBF9F" stroke-width="2" />
+                <polygon points="20,28 44,28 32,60" fill="#F5E6CA" stroke="#D4943A" stroke-width="2"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+        <span class="loader-text">Skoopy Scoop</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-icon">🍦</div>
+                <span class="nav-logo-text">Skoopy Scoop</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="flavors.html">Flavors</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reviews.html" class="active">Reviews</a>
+                <a href="offers.html">Offers</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="cart.html" class="nav-cart">🛒<span class="badge">3</span></a>
+                <a href="login.html" class="btn-nav-login">Sign In</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>⭐ Customer Reviews</h1>
+        <p>Real reviews from real ice cream lovers around the world</p>
+    </div>
+
+    <!-- Average Rating Summary -->
+    <section class="section" style="padding-top: 60px;">
+        <div class="container">
+            <div class="reviews-summary reveal">
+                <div class="reviews-avg-rating">4.9</div>
+                <div class="reviews-stars">⭐⭐⭐⭐⭐</div>
+                <p class="reviews-count">Based on 25,847 reviews</p>
+                <div style="display: flex; justify-content: center; gap: 24px; margin-top: 20px;">
+                    <div style="text-align: center;">
+                        <div style="font-weight: 900; font-size: 1.3rem; color: var(--chocolate);">98%</div>
+                        <div style="font-size: 0.8rem; color: var(--gray-600);">Would recommend</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-weight: 900; font-size: 1.3rem; color: var(--chocolate);">5.0</div>
+                        <div style="font-size: 0.8rem; color: var(--gray-600);">Taste Quality</div>
+                    </div>
+                    <div style="text-align: center;">
+                        <div style="font-weight: 900; font-size: 1.3rem; color: var(--chocolate);">4.8</div>
+                        <div style="font-size: 0.8rem; color: var(--gray-600);">Service</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Reviews Carousel -->
+            <div class="section-header reveal" style="margin-top: 60px;">
+                <span class="section-badge">💬 Testimonials</span>
+                <h2 class="section-title">What Our Customers Say</h2>
+            </div>
+
+            <div class="reviews-carousel reveal">
+                <div class="reviews-track">
+                    <div class="review-card">
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="review-text">"The best ice cream I've ever had! The Belgian Chocolate is absolutely
+                            divine. My kids are obsessed with the strawberry flavor!"</p>
+                        <div class="review-author">
+                            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=80&h=80&fit=crop&crop=face"
+                                alt="Sarah" class="review-avatar">
+                            <div class="review-author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>Regular Customer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="review-text">"Skoopy Scoop is our go-to family spot every weekend. The flavors are
+                            unique, always fresh, and the staff is so friendly!"</p>
+                        <div class="review-author">
+                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=80&h=80&fit=crop&crop=face"
+                                alt="Mike" class="review-avatar">
+                            <div class="review-author-info">
+                                <h4>Mike Chen</h4>
+                                <p>Ice Cream Enthusiast</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="review-text">"The mint chocolate chip here is unreal. Creamy, refreshing, and so
+                            flavorful. This is my go-to dessert spot in the city!"</p>
+                        <div class="review-author">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=80&h=80&fit=crop&crop=face"
+                                alt="Emily" class="review-avatar">
+                            <div class="review-author-info">
+                                <h4>Emily Roberts</h4>
+                                <p>Food Blogger</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="review-text">"I tried the Caramel Crunch and I was blown away. The toffee pieces add
+                            the perfect crunch. Will definitely come back!"</p>
+                        <div class="review-author">
+                            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=80&h=80&fit=crop&crop=face"
+                                alt="David" class="review-avatar">
+                            <div class="review-author-info">
+                                <h4>David Martinez</h4>
+                                <p>First-time Visitor</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="review-text">"As a professional chef, I can tell you their ingredients are top-notch.
+                            The texture, the taste — everything is perfection."</p>
+                        <div class="review-author">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?w=80&h=80&fit=crop&crop=face"
+                                alt="James" class="review-avatar">
+                            <div class="review-author-info">
+                                <h4>Chef James Wright</h4>
+                                <p>Professional Chef</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="review-text">"My birthday party at Skoopy Scoop was perfect! They set up the sundae
+                            bar and everyone had the best time. Highly recommend!"</p>
+                        <div class="review-author">
+                            <img src="https://images.unsplash.com/photo-1544005313-94ddf0286df2?w=80&h=80&fit=crop&crop=face"
+                                alt="Lisa" class="review-avatar">
+                            <div class="review-author-info">
+                                <h4>Lisa Park</h4>
+                                <p>Event Customer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">⭐⭐⭐⭐</div>
+                        <p class="review-text">"Great flavors and wonderful ambiance. The only thing I'd love is more
+                            vegan options. But overall, an amazing experience!"</p>
+                        <div class="review-author">
+                            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=80&h=80&fit=crop&crop=face"
+                                alt="Rachel" class="review-avatar">
+                            <div class="review-author-info">
+                                <h4>Rachel Green</h4>
+                                <p>Vegan Food Lover</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="review-text">"Delivered frozen perfection right to my door! The packaging was
+                            beautiful and the ice cream tasted like it was just scooped."</p>
+                        <div class="review-author">
+                            <img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=80&h=80&fit=crop&crop=face"
+                                alt="Tom" class="review-avatar">
+                            <div class="review-author-info">
+                                <h4>Tom Anderson</h4>
+                                <p>Delivery Customer</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-stars">⭐⭐⭐⭐⭐</div>
+                        <p class="review-text">"The Mango Sunrise Sorbet is the best thing I've ever tasted in my life.
+                            It's refreshing, sweet, and totally addictive. I'm hooked!"</p>
+                        <div class="review-author">
+                            <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?w=80&h=80&fit=crop&crop=face"
+                                alt="Priya" class="review-avatar">
+                            <div class="review-author-info">
+                                <h4>Priya Sharma</h4>
+                                <p>Sorbet Lover</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-controls">
+                    <button class="carousel-btn carousel-prev" aria-label="Previous">◀</button>
+                    <button class="carousel-btn carousel-next" aria-label="Next">▶</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="nav-logo-text">Skoopy Scoop</span>
+                <p>Bringing happiness in every scoop since 2015.</p>
+                <div class="footer-social">
+                    <a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">🎵</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4><a href="index.html">Home</a><a href="flavors.html">Flavors</a><a
+                    href="about.html">About Us</a><a href="gallery.html">Gallery</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4><a href="contact.html">Contact Us</a><a href="faq.html">FAQ</a><a
+                    href="offers.html">Offers</a><a href="login.html">Login</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4><a>📞 (123) 456-7890</a><a>✉️ hello@skoopyscoop.com</a><a>📍 123 Scoop Lane, Sweet
+                    City</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Skoopy Scoop. All rights reserved.</p>
+            <p>Made with 🍦 and ❤️</p>
+        </div>
+    </footer>
+
+    <button class="live-chat-btn" aria-label="Live Chat">💬</button>
+    <script src="script.js"></script>
+</body>
+
+</html>

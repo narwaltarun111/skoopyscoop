@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us — Skoopy Scoop</title>
+    <meta name="description"
+        content="Get in touch with Skoopy Scoop! Visit our store, call us, or send a message. We'd love to hear from you.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍨</text></svg>">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader-overlay" id="loader">
+        <div class="loader-cone">
+            <svg viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="20" r="16" fill="#FFB6C1" stroke="#E8899A" stroke-width="2" />
+                <circle cx="22" cy="16" r="10" fill="#87CEEB" stroke="#5BB5D5" stroke-width="2" />
+                <circle cx="42" cy="16" r="10" fill="#98D4BB" stroke="#6BBF9F" stroke-width="2" />
+                <polygon points="20,28 44,28 32,60" fill="#F5E6CA" stroke="#D4943A" stroke-width="2"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+        <span class="loader-text">Skoopy Scoop</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-icon">🍦</div>
+                <span class="nav-logo-text">Skoopy Scoop</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="flavors.html">Flavors</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="offers.html">Offers</a>
+                <a href="faq.html">FAQ</a>
+                <a href="contact.html" class="active">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="cart.html" class="nav-cart">🛒<span class="badge">3</span></a>
+                <a href="login.html" class="btn-nav-login">Sign In</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>📞 Contact & Support</h1>
+        <p>Have questions or feedback? We'd love to hear from you!</p>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div class="contact-form-card reveal-left">
+                    <h2
+                        style="font-family: var(--font-display); font-size: 1.8rem; color: var(--chocolate); margin-bottom: 8px;">
+                        Send Us a Message</h2>
+                    <p style="color: var(--gray-600); margin-bottom: 28px; font-size: 0.95rem;">We'll get back to you
+                        within 24 hours!</p>
+                    <form id="contact-form">
+                        <div class="form-group">
+                            <label for="name">Your Name</label>
+                            <input type="text" class="form-control" id="name" placeholder="e.g. John Doe" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" class="form-control" id="email" placeholder="e.g. john@email.com"
+                                required>
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <input type="text" class="form-control" id="subject" placeholder="What's this about?">
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea class="form-control" id="message" placeholder="Tell us how we can help..."
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary" style="width: 100%; text-align: center;">Send Message
+                            💌</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div class="reveal-right">
+                    <div class="contact-info-card">
+                        <h3
+                            style="font-family: var(--font-display); font-size: 1.5rem; color: var(--chocolate); margin-bottom: 28px;">
+                            Get In Touch</h3>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">📞</div>
+                            <div class="contact-info-text">
+                                <h4>Phone</h4>
+                                <p>(123) 456-7890</p>
+                                <p>Mon — Sat, 10am — 10pm</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">✉️</div>
+                            <div class="contact-info-text">
+                                <h4>Email</h4>
+                                <p>hello@skoopyscoop.com</p>
+                                <p>We reply within 24 hours</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">📍</div>
+                            <div class="contact-info-text">
+                                <h4>Visit Us</h4>
+                                <p>123 Scoop Lane</p>
+                                <p>Sweet City, SC 10001</p>
+                            </div>
+                        </div>
+                        <div class="contact-info-item">
+                            <div class="contact-info-icon">🕐</div>
+                            <div class="contact-info-text">
+                                <h4>Opening Hours</h4>
+                                <p>Mon — Fri: 10am — 10pm</p>
+                                <p>Sat — Sun: 9am — 11pm</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Map -->
+                    <div class="map-container reveal">
+                        <iframe
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d193595.15830869428!2d-74.11976397304903!3d40.69766374874431!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c24fa5d33f083b%3A0xc80b8f06e177fe62!2sNew%20York%2C%20NY%2C%20USA!5e0!3m2!1sen!2sin!4v1635175073919!5m2!1sen!2sin"
+                            allowfullscreen="" loading="lazy" title="Skoopy Scoop Location"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="nav-logo-text">Skoopy Scoop</span>
+                <p>Bringing happiness in every scoop since 2015.</p>
+                <div class="footer-social"><a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">🎵</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4><a href="index.html">Home</a><a href="flavors.html">Flavors</a><a
+                    href="about.html">About Us</a><a href="gallery.html">Gallery</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4><a href="contact.html">Contact Us</a><a href="faq.html">FAQ</a><a
+                    href="offers.html">Offers</a><a href="login.html">Login</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4><a>📞 (123) 456-7890</a><a>✉️ hello@skoopyscoop.com</a><a>📍 123 Scoop Lane, Sweet
+                    City</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Skoopy Scoop. All rights reserved.</p>
+            <p>Made with 🍦 and ❤️</p>
+        </div>
+    </footer>
+
+    <button class="live-chat-btn" aria-label="Live Chat">💬</button>
+    <script src="script.js"></script>
+</body>
+
+</html>

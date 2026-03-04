@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FAQ — Skoopy Scoop</title>
+    <meta name="description"
+        content="Frequently asked questions about Skoopy Scoop — orders, delivery, allergens, locations, and more.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🍨</text></svg>">
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loader-overlay" id="loader">
+        <div class="loader-cone">
+            <svg viewBox="0 0 64 64" fill="none">
+                <circle cx="32" cy="20" r="16" fill="#FFB6C1" stroke="#E8899A" stroke-width="2" />
+                <circle cx="22" cy="16" r="10" fill="#87CEEB" stroke="#5BB5D5" stroke-width="2" />
+                <circle cx="42" cy="16" r="10" fill="#98D4BB" stroke="#6BBF9F" stroke-width="2" />
+                <polygon points="20,28 44,28 32,60" fill="#F5E6CA" stroke="#D4943A" stroke-width="2"
+                    stroke-linejoin="round" />
+            </svg>
+        </div>
+        <span class="loader-text">Skoopy Scoop</span>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <div class="nav-logo-icon">🍦</div>
+                <span class="nav-logo-text">Skoopy Scoop</span>
+            </a>
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="flavors.html">Flavors</a>
+                <a href="about.html">About</a>
+                <a href="gallery.html">Gallery</a>
+                <a href="reviews.html">Reviews</a>
+                <a href="offers.html">Offers</a>
+                <a href="faq.html" class="active">FAQ</a>
+                <a href="contact.html">Contact</a>
+            </div>
+            <div class="nav-actions">
+                <a href="cart.html" class="nav-cart">🛒<span class="badge">3</span></a>
+                <a href="login.html" class="btn-nav-login">Sign In</a>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <h1>❓ Frequently Asked Questions</h1>
+        <p>Everything you need to know about Skoopy Scoop</p>
+    </div>
+
+    <!-- FAQ -->
+    <section class="section">
+        <div class="container">
+            <div class="faq-list">
+                <div class="faq-item reveal">
+                    <button class="faq-question">
+                        <span>What are your store opening hours?</span>
+                        <div class="faq-icon">+</div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Our stores are open Monday to Friday from 10am to 10pm, and
+                            Saturday & Sunday from 9am to 11pm. Holiday hours may vary — check our social media for
+                            updates!</div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" style="animation-delay:0.05s">
+                    <button class="faq-question">
+                        <span>Do you offer delivery?</span>
+                        <div class="faq-icon">+</div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Yes! We deliver within a 10-mile radius of each store. Orders are
+                            packed in insulated containers with dry ice to keep your ice cream perfectly frozen.
+                            Delivery usually takes 30-45 minutes.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" style="animation-delay:0.1s">
+                    <button class="faq-question">
+                        <span>Do you have vegan or dairy-free options?</span>
+                        <div class="faq-icon">+</div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Absolutely! We have a growing selection of dairy-free and vegan
+                            sorbets and coconut milk-based ice cream flavors. Ask in-store or check our Flavors page for
+                            the latest options.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" style="animation-delay:0.15s">
+                    <button class="faq-question">
+                        <span>Can I host a birthday party at Skoopy Scoop?</span>
+                        <div class="faq-icon">+</div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Of course! We offer private party packages with sundae bars,
+                            custom flavors, decorations, and party favors. Contact us at least 2 weeks in advance to
+                            book your event.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" style="animation-delay:0.2s">
+                    <button class="faq-question">
+                        <span>What allergens are present in your products?</span>
+                        <div class="faq-icon">+</div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Our ice cream may contain dairy, eggs, nuts, soy, and wheat. Each
+                            flavor has allergen information listed on the menu board and on our website. Please ask our
+                            staff if you have any specific allergy concerns.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" style="animation-delay:0.25s">
+                    <button class="faq-question">
+                        <span>How can I earn loyalty rewards?</span>
+                        <div class="faq-icon">+</div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Sign up for our Sweet Rewards program! Earn 1 point for every $1
+                            spent. At 50 points, you get a free scoop. At 100 points, get a free sundae. Sign up at any
+                            store or through our website.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" style="animation-delay:0.3s">
+                    <button class="faq-question">
+                        <span>Do you offer catering for events?</span>
+                        <div class="faq-icon">+</div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">Yes! We provide ice cream catering for weddings, corporate events,
+                            school functions, and more. We bring our mobile ice cream cart with a selection of flavors
+                            and toppings. Get a quote on our Contact page.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" style="animation-delay:0.35s">
+                    <button class="faq-question">
+                        <span>Can I customize my own ice cream flavor?</span>
+                        <div class="faq-icon">+</div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">While we don't create custom flavors on the spot, we do take
+                            flavor suggestions! If your idea gets enough votes on our social media, our flavor team will
+                            bring it to life. We also offer custom sundaes where you mix and match any combo.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" style="animation-delay:0.4s">
+                    <button class="faq-question">
+                        <span>What payment methods do you accept?</span>
+                        <div class="faq-icon">+</div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">We accept cash, all major credit/debit cards, Apple Pay, Google
+                            Pay, and PayPal. For online orders, we also accept gift cards.</div>
+                    </div>
+                </div>
+
+                <div class="faq-item reveal" style="animation-delay:0.45s">
+                    <button class="faq-question">
+                        <span>How do I use a promo code?</span>
+                        <div class="faq-icon">+</div>
+                    </button>
+                    <div class="faq-answer">
+                        <div class="faq-answer-inner">For online orders, enter the promo code at checkout. For in-store
+                            purchases, simply show the code to our cashier before payment. Promo codes cannot be
+                            combined with other discounts.</div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 60px;" class="reveal">
+                <p style="color: var(--gray-600); margin-bottom: 20px; font-size: 1.05rem;">Still have questions?</p>
+                <a href="contact.html" class="btn-primary">📞 Contact Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <span class="nav-logo-text">Skoopy Scoop</span>
+                <p>Bringing happiness in every scoop since 2015.</p>
+                <div class="footer-social"><a href="#">📘</a><a href="#">📸</a><a href="#">🐦</a><a href="#">🎵</a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links</h4><a href="index.html">Home</a><a href="flavors.html">Flavors</a><a
+                    href="about.html">About Us</a><a href="gallery.html">Gallery</a>
+            </div>
+            <div class="footer-col">
+                <h4>Support</h4><a href="contact.html">Contact Us</a><a href="faq.html">FAQ</a><a
+                    href="offers.html">Offers</a><a href="login.html">Login</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact</h4><a>📞 (123) 456-7890</a><a>✉️ hello@skoopyscoop.com</a><a>📍 123 Scoop Lane, Sweet
+                    City</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Skoopy Scoop. All rights reserved.</p>
+            <p>Made with 🍦 and ❤️</p>
+        </div>
+    </footer>
+
+    <button class="live-chat-btn" aria-label="Live Chat">💬</button>
+    <script src="script.js"></script>
+</body>
+
+</html>
